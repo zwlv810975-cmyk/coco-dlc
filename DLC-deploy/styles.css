@@ -24,12 +24,22 @@
 
 * {
   box-sizing: border-box;
+  touch-action: manipulation;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
 }
 
 html,
 body {
+  width: 100%;
   min-height: 100%;
   margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+  -webkit-text-size-adjust: 100%;
 }
 
 body {
@@ -40,16 +50,22 @@ body {
     radial-gradient(circle at 16% 18%, rgba(120, 168, 220, 0.18), transparent 30%),
     radial-gradient(circle at 48% 70%, rgba(239, 134, 173, 0.12), transparent 28%),
     linear-gradient(165deg, #141a2c 0%, #2a334c 38%, #5a4258 72%, #c48b72 100%);
-  overflow-x: hidden;
 }
 
 button {
   font: inherit;
 }
 
+input,
+textarea,
+select {
+  font-size: 16px;
+}
+
 .app {
   position: relative;
   min-height: 100vh;
+  min-height: 100lvh;
   isolation: isolate;
 }
 
@@ -58,6 +74,7 @@ button {
   inset: 0;
   display: none;
   min-height: 100vh;
+  min-height: 100lvh;
   padding: 24px 14px 20px;
 }
 
@@ -266,6 +283,7 @@ button {
   width: 100%;
   aspect-ratio: 9 / 16;
   max-height: calc(100vh - 180px);
+  max-height: calc(100lvh - 180px);
   overflow: hidden;
   border: 3px solid rgba(255, 225, 153, 0.86);
   border-radius: 8px;
