@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>And Then There Was You — DLC</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="app" aria-live="polite">
+      <section id="dlcCover" class="screen cover-screen is-active">
+        <div class="starfield" aria-hidden="true"></div>
+        <div class="cover-stage">
+          <button id="openDlc" class="magic-book" type="button" aria-label="打开 DLC 故事">
+            <span class="book-spine"></span>
+            <span class="book-face">
+              <img class="cover-art" src="assets/cover-qixi.png" alt="下雨的时候就让它陪你" />
+            </span>
+            <span class="ripple-cue edge-hint" aria-hidden="true"></span>
+          </button>
+        </div>
+      </section>
+
+      <section id="dlcPageOne" class="screen page-screen" data-page="9">
+        <div class="book-spread">
+          <article class="paper-panel">
+            <div id="dlcStage" class="slide-stage dlc-slide" data-step="0">
+              <div class="slide shot is-current" data-shot="0">
+                <img class="scene-art" src="assets/scene1-package.png" alt="Coco 在高级公寓里收到巨大的包裹" />
+                <p class="scene-caption">早上。</p>
+                <p class="prompt-button">好重呀，什么东西这么重！！</p>
+              </div>
+
+              <div class="slide shot" data-shot="1">
+                <img class="scene-art" src="assets/scene1-open.png" alt="Coco 跪在半开的纸箱旁，里面隐约露出饼饼" />
+                <button id="dlcOpenBox" class="prompt-button is-action" type="button" disabled>拆开它叭</button>
+              </div>
+
+              <div class="slide shot" data-shot="2">
+                <img class="scene-art" src="assets/scene1-hug.png" alt="巨大的饼饼完整出现，Coco 抱着它，旁边是已经打开的纸箱" />
+                <button id="dlcTooBig" class="prompt-button is-action hidden" type="button">这是不是有点太大了？</button>
+              </div>
+
+              <div class="slide shot" data-shot="3">
+                <img class="scene-art" src="assets/scene2-selfie.png" alt="Coco 抱着巨大的饼饼自拍" />
+                <img id="dlcFlyPhoto" class="fly-photo" src="assets/scene2-selfie.png" alt="" aria-hidden="true" />
+              </div>
+
+              <div class="slide shot" data-shot="4">
+                <img class="scene-art dimmed" src="assets/scene2-selfie.png" alt="Coco 把照片发给 L" />
+                <div class="wechat-phone dlc-wechat">
+                  <div class="chat-status">
+                    <strong>10:28</strong>
+                    <span class="phone-status-icons">
+                      <i class="signal-bars" aria-hidden="true"><b></b><b></b><b></b></i>
+                      <i class="battery-icon" aria-hidden="true"><b>91</b></i>
+                    </span>
+                  </div>
+                  <div class="wechat-title">
+                    <span>‹</span>
+                    <img src="assets/l-social-avatar.jpg" alt="L 的头像" />
+                    <strong>L</strong>
+                    <b>•••</b>
+                  </div>
+                  <div id="dlcDayScroll" class="chat-scroll">
+                    <div class="chat-time">今天</div>
+                    <div class="bubble-row me hidden" data-day="0">
+                      <div class="chat-photo-stack">
+                        <img class="chat-photo" src="assets/scene2-selfie.png" alt="发给 L 的自拍" />
+                      </div>
+                    </div>
+                    <div class="bubble-row me hidden" data-day="1"><span>这只好大啊！</span></div>
+                    <div class="bubble-row other hidden" data-day="2"><span>成都是不是总在下雨</span></div>
+                    <div class="bubble-row other hidden" data-day="3"><span>下雨的时候会打雷呀。</span></div>
+                    <div class="bubble-row other hidden" data-day="4"><span>打雷了你不是会害怕嘛。</span></div>
+                  </div>
+                  <button id="dlcDayNext" class="chat-input-next" type="button" aria-label="发送消息">
+                    <span id="dlcDayDraft">这只好大啊！</span>
+                    <i>发送</i>
+                  </button>
+                </div>
+              </div>
+
+              <div class="slide shot" data-shot="5">
+                <img class="scene-art" src="assets/scene2-rain.png" alt="雨夜卧室里，Coco 在床上看手机，巨大的饼饼陪在她身边" />
+                <div class="rain-layer" aria-hidden="true"></div>
+                <div id="dlcNightPanel" class="night-chat hidden">
+                  <article class="night-note hidden" data-night="0">
+                    <img class="night-note-avatar" src="assets/l-social-avatar.jpg" alt="" />
+                    <div class="night-note-body">
+                      <strong>L</strong>
+                      <p>所以以后打雷的时候，你就抱着它睡呀。</p>
+                    </div>
+                  </article>
+                  <article class="night-note hidden" data-night="1">
+                    <img class="night-note-avatar" src="assets/l-social-avatar.jpg" alt="" />
+                    <div class="night-note-body">
+                      <strong>L</strong>
+                      <p>这么大一只，刚好可以把你抱住。</p>
+                    </div>
+                  </article>
+                  <article class="night-note hidden" data-night="2">
+                    <img class="night-note-avatar" src="assets/l-social-avatar.jpg" alt="" />
+                    <div class="night-note-body">
+                      <strong>L</strong>
+                      <p>有它陪着你，你就不要害怕啦～</p>
+                    </div>
+                  </article>
+                </div>
+              </div>
+
+              <div class="slide shot" data-shot="6">
+                <img class="scene-art" src="assets/scene2-hide.png" alt="窗外闪电，Coco 和饼饼一起躲在被子里" />
+                <div class="rain-layer" aria-hidden="true"></div>
+                <div id="dlcLightning" class="lightning-flash" aria-hidden="true"></div>
+              </div>
+
+              <div class="slide shot" data-shot="7">
+                <img class="scene-art" src="assets/scene3-bed.png" alt="Coco 躺在床上抱着饼饼，手机亮着，窗外仍在下雨" />
+                <div class="rain-layer soft-rain" aria-hidden="true"></div>
+                <div id="dlcFinalPanel" class="night-chat hidden">
+                  <article class="night-note hidden" data-final="0">
+                    <img class="night-note-avatar" src="assets/l-social-avatar.jpg" alt="" />
+                    <div class="night-note-body">
+                      <strong>L</strong>
+                      <p>哦对了。</p>
+                    </div>
+                  </article>
+                  <article class="night-note hidden" data-final="1">
+                    <img class="night-note-avatar" src="assets/l-social-avatar.jpg" alt="" />
+                    <div class="night-note-body">
+                      <strong>L</strong>
+                      <p>还有吖。</p>
+                    </div>
+                  </article>
+                  <article class="night-note hidden" data-final="2">
+                    <img class="night-note-avatar" src="assets/l-social-avatar.jpg" alt="" />
+                    <div class="night-note-body">
+                      <strong>L</strong>
+                      <p>七夕快乐～</p>
+                    </div>
+                  </article>
+                </div>
+                <p id="dlcNarration" class="prompt-button narration hidden">
+                  <span id="dlcNarrationText"></span>
+                </p>
+                <p id="dlcQixi" class="qixi-sign hidden">七夕快乐。♡</p>
+              </div>
+
+              <div class="slide shot" data-shot="8">
+                <img class="scene-art" src="assets/scene3-together.png" alt="七夕，Coco 和 L 一起靠在饼饼身边" />
+              </div>
+              <button id="dlcTap" class="stage-tap" type="button" aria-label="点击屏幕继续"></button>
+            </div>
+
+            <button id="dlcRestart" class="page-turn hidden" type="button" aria-label="回到封面">↺</button>
+            <div class="book-page-number" aria-label="第 IX 页">IX</div>
+          </article>
+        </div>
+      </section>
+
+      <div id="sparkles" class="sparkles" aria-hidden="true"></div>
+    </main>
+
+    <script src="script.js" charset="utf-8"></script>
+  </body>
+</html>
